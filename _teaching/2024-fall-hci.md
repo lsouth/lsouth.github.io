@@ -1,5 +1,5 @@
 ---
-title: "Human-Computer Interaction (Professor)"
+title: "Human-Computer Interaction"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2024-fall-hci

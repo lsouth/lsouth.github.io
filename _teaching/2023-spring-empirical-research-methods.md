@@ -1,5 +1,5 @@
 ---
-title: "Empirical Research Methods (Instructor of record)"
+title: "Empirical Research Methods"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2023-spring-empirical-research-methods

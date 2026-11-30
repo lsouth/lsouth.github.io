@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Laura South"
 title_separator          : "-"
 name                     : &name "Laura South"
-description              : &description "Visiting Assistant Professor of Computer Science at Williams College"
+description              : &description "Lecturer of Computer Science at the University of New Hampshire"
 url                      : https://lsouth.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lsouth/lsouth.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Laura South"
   avatar           : "laura-south-424x424.jpg"
-  bio              : "Visiting Assistant Professor of Computer Science at Williams College"
-  location         : "Williamstown, MA"
-  employer         : "Williams College"
+  bio              : "Lecturer of Computer Science at the University of New Hampshire"
+  location         : "Durham, NH"
+  employer         : "University of New Hampshire"
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=yRTXb80AAAAJ&hl=en"
-  email            : "ls22@williams.edu"
+  email            : "laura.south@unh.edu"
   researchgate     :
   uri              :
   bitbucket        :
